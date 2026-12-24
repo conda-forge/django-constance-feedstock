@@ -2,16 +2,15 @@
 schema_version: 1
 
 context:
-  name: django-constance
-  version: 4.3.5
+  version: "4.6.0"
 
 package:
-  name: ${{ name|lower }}
+  name: django-constance
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/django_constance-${{ version }}.tar.gz
-  sha256: 081177483d272b664cf768deae76fc2fbb0a777076f45620b6fde4d9075ee2b3
+  url: https://pypi.org/packages/source/d/django-constance/django_constance-${{ version }}.tar.gz
+  sha256: 9bcb061eac99f6427852a1de523f28e985214e68c7e3b5a329d3fb73753beb4c
 
 build:
   number: 0
@@ -26,20 +25,22 @@ requirements:
     - setuptools-scm >=8
     - pip
   run:
-    - python >=${{ python_min }},<4.0
+    - python >=${{ python_min }}
     - django >=4.2
 tests:
   - python:
       imports:
         - constance
-      python_version: ${{ python_min }}.*
       pip_check: true
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
 
 about:
   summary: Django live settings with pluggable backends, including Redis.
   license: BSD-3-Clause
   license_file: LICENSE
-  homepage: https://github.com/jazzband/django-constance
+  homepage: https://github.com/django-commons/django-constance
 
 extra:
   recipe-maintainers:
