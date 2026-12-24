@@ -3,7 +3,7 @@ About django-constance-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/django-constance-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/jazzband/django-constance
+Home: https://github.com/django-commons/django-constance
 
 Package license: BSD-3-Clause
 
