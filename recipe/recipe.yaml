@@ -31,7 +31,6 @@ tests:
   - python:
       imports:
         - constance
-      python_version: ${{ python_min }}.*
       pip_check: true
       python_version:
         - ${{ python_min }}.*
