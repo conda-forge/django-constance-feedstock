@@ -9,7 +9,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/d/django_constance-${{ version }}.tar.gz
+  url: https://pypi.org/packages/source/d/django-constance/django_constance-${{ version }}.tar.gz
   sha256: 9bcb061eac99f6427852a1de523f28e985214e68c7e3b5a329d3fb73753beb4c
 
 build:
